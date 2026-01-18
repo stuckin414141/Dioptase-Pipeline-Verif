@@ -1,0 +1,8 @@
+# running in tlb/src/
+read -formal tlb.v
+prep -top tlb
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

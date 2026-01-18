@@ -1,0 +1,680 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.60+70 (git sha1 8101c87fa, clang++ 18.1.8 -fPIC -O3)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: tlb.v
+Parsing formal SystemVerilog input from `tlb.v' to AST representation.
+verilog frontend filename tlb.v
+Storing AST representation for module `$abstract\tlb'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\tlb'.
+Generating RTLIL representation for module `\tlb'.
+
+2.2.1. Analyzing design hierarchy..
+Top module:  \tlb
+
+2.2.2. Analyzing design hierarchy..
+Top module:  \tlb
+Removing unused module `$abstract\tlb'.
+Removed 1 unused modules.
+
+2.3. Executing PROC pass (convert processes to netlists).
+
+2.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 3 switch rules as full_case in process $proc$tlb.v:124$234 in module tlb.
+Removed a total of 0 dead cases.
+
+2.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 92 assignments to connections.
+
+2.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\tlb.$proc$tlb.v:32$512'.
+  Set init value: \eviction_tgt = 3'000
+
+2.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~3 debug messages>
+
+2.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\tlb.$proc$tlb.v:32$512'.
+Creating decoders for process `\tlb.$proc$tlb.v:19$503'.
+Creating decoders for process `\tlb.$proc$tlb.v:121$500'.
+Creating decoders for process `\tlb.$proc$tlb.v:120$497'.
+Creating decoders for process `\tlb.$proc$tlb.v:119$494'.
+Creating decoders for process `\tlb.$proc$tlb.v:118$491'.
+Creating decoders for process `\tlb.$proc$tlb.v:117$488'.
+Creating decoders for process `\tlb.$proc$tlb.v:116$485'.
+Creating decoders for process `\tlb.$proc$tlb.v:115$482'.
+Creating decoders for process `\tlb.$proc$tlb.v:114$479'.
+Creating decoders for process `\tlb.$proc$tlb.v:110$476'.
+Creating decoders for process `\tlb.$proc$tlb.v:110$473'.
+Creating decoders for process `\tlb.$proc$tlb.v:109$470'.
+Creating decoders for process `\tlb.$proc$tlb.v:109$467'.
+Creating decoders for process `\tlb.$proc$tlb.v:108$464'.
+Creating decoders for process `\tlb.$proc$tlb.v:108$461'.
+Creating decoders for process `\tlb.$proc$tlb.v:107$458'.
+Creating decoders for process `\tlb.$proc$tlb.v:107$455'.
+Creating decoders for process `\tlb.$proc$tlb.v:106$452'.
+Creating decoders for process `\tlb.$proc$tlb.v:106$449'.
+Creating decoders for process `\tlb.$proc$tlb.v:105$446'.
+Creating decoders for process `\tlb.$proc$tlb.v:105$443'.
+Creating decoders for process `\tlb.$proc$tlb.v:104$440'.
+Creating decoders for process `\tlb.$proc$tlb.v:104$437'.
+Creating decoders for process `\tlb.$proc$tlb.v:103$434'.
+Creating decoders for process `\tlb.$proc$tlb.v:103$431'.
+Creating decoders for process `\tlb.$proc$tlb.v:99$428'.
+Creating decoders for process `\tlb.$proc$tlb.v:98$425'.
+Creating decoders for process `\tlb.$proc$tlb.v:97$422'.
+Creating decoders for process `\tlb.$proc$tlb.v:96$419'.
+Creating decoders for process `\tlb.$proc$tlb.v:95$416'.
+Creating decoders for process `\tlb.$proc$tlb.v:94$413'.
+Creating decoders for process `\tlb.$proc$tlb.v:93$410'.
+Creating decoders for process `\tlb.$proc$tlb.v:92$407'.
+Creating decoders for process `\tlb.$proc$tlb.v:86$404'.
+Creating decoders for process `\tlb.$proc$tlb.v:86$401'.
+Creating decoders for process `\tlb.$proc$tlb.v:85$398'.
+Creating decoders for process `\tlb.$proc$tlb.v:85$395'.
+Creating decoders for process `\tlb.$proc$tlb.v:84$392'.
+Creating decoders for process `\tlb.$proc$tlb.v:84$389'.
+Creating decoders for process `\tlb.$proc$tlb.v:83$386'.
+Creating decoders for process `\tlb.$proc$tlb.v:83$383'.
+Creating decoders for process `\tlb.$proc$tlb.v:82$380'.
+Creating decoders for process `\tlb.$proc$tlb.v:82$377'.
+Creating decoders for process `\tlb.$proc$tlb.v:81$374'.
+Creating decoders for process `\tlb.$proc$tlb.v:81$371'.
+Creating decoders for process `\tlb.$proc$tlb.v:80$368'.
+Creating decoders for process `\tlb.$proc$tlb.v:80$365'.
+Creating decoders for process `\tlb.$proc$tlb.v:79$362'.
+Creating decoders for process `\tlb.$proc$tlb.v:79$359'.
+Creating decoders for process `\tlb.$proc$tlb.v:75$356'.
+Creating decoders for process `\tlb.$proc$tlb.v:74$353'.
+Creating decoders for process `\tlb.$proc$tlb.v:73$350'.
+Creating decoders for process `\tlb.$proc$tlb.v:72$347'.
+Creating decoders for process `\tlb.$proc$tlb.v:71$344'.
+Creating decoders for process `\tlb.$proc$tlb.v:70$341'.
+Creating decoders for process `\tlb.$proc$tlb.v:69$338'.
+Creating decoders for process `\tlb.$proc$tlb.v:68$335'.
+Creating decoders for process `\tlb.$proc$tlb.v:64$332'.
+Creating decoders for process `\tlb.$proc$tlb.v:64$329'.
+Creating decoders for process `\tlb.$proc$tlb.v:63$326'.
+Creating decoders for process `\tlb.$proc$tlb.v:63$323'.
+Creating decoders for process `\tlb.$proc$tlb.v:62$320'.
+Creating decoders for process `\tlb.$proc$tlb.v:62$317'.
+Creating decoders for process `\tlb.$proc$tlb.v:61$314'.
+Creating decoders for process `\tlb.$proc$tlb.v:61$311'.
+Creating decoders for process `\tlb.$proc$tlb.v:60$308'.
+Creating decoders for process `\tlb.$proc$tlb.v:60$305'.
+Creating decoders for process `\tlb.$proc$tlb.v:59$302'.
+Creating decoders for process `\tlb.$proc$tlb.v:59$299'.
+Creating decoders for process `\tlb.$proc$tlb.v:58$296'.
+Creating decoders for process `\tlb.$proc$tlb.v:58$293'.
+Creating decoders for process `\tlb.$proc$tlb.v:57$290'.
+Creating decoders for process `\tlb.$proc$tlb.v:57$287'.
+Creating decoders for process `\tlb.$proc$tlb.v:124$234'.
+     1/31: $3$memwr$\cache$tlb.v:137$89_EN[38:0]$278
+     2/31: $3$memwr$\cache$tlb.v:136$88_EN[38:0]$277
+     3/31: $3$memwr$\cache$tlb.v:135$87_EN[38:0]$276
+     4/31: $3$memwr$\cache$tlb.v:134$86_EN[38:0]$275
+     5/31: $3$memwr$\cache$tlb.v:133$85_EN[38:0]$274
+     6/31: $3$memwr$\cache$tlb.v:132$84_EN[38:0]$273
+     7/31: $3$memwr$\cache$tlb.v:131$83_EN[38:0]$272
+     8/31: $3$memwr$\cache$tlb.v:130$82_EN[38:0]$271
+     9/31: $2$memwr$\cache$tlb.v:127$81_EN[38:0]$261
+    10/31: $2$memwr$\cache$tlb.v:127$81_DATA[38:0]$260
+    11/31: $2$memwr$\cache$tlb.v:127$81_ADDR[2:0]$259
+    12/31: $2$memwr$\cache$tlb.v:137$89_EN[38:0]$269
+    13/31: $2$memwr$\cache$tlb.v:136$88_EN[38:0]$268
+    14/31: $2$memwr$\cache$tlb.v:135$87_EN[38:0]$267
+    15/31: $2$memwr$\cache$tlb.v:134$86_EN[38:0]$266
+    16/31: $2$memwr$\cache$tlb.v:133$85_EN[38:0]$265
+    17/31: $2$memwr$\cache$tlb.v:132$84_EN[38:0]$264
+    18/31: $2$memwr$\cache$tlb.v:131$83_EN[38:0]$263
+    19/31: $2$memwr$\cache$tlb.v:130$82_EN[38:0]$262
+    20/31: $1$memwr$\cache$tlb.v:137$89_EN[38:0]$256
+    21/31: $1$memwr$\cache$tlb.v:136$88_EN[38:0]$255
+    22/31: $1$memwr$\cache$tlb.v:135$87_EN[38:0]$254
+    23/31: $1$memwr$\cache$tlb.v:134$86_EN[38:0]$253
+    24/31: $1$memwr$\cache$tlb.v:133$85_EN[38:0]$252
+    25/31: $1$memwr$\cache$tlb.v:132$84_EN[38:0]$251
+    26/31: $1$memwr$\cache$tlb.v:131$83_EN[38:0]$250
+    27/31: $1$memwr$\cache$tlb.v:130$82_EN[38:0]$249
+    28/31: $1$memwr$\cache$tlb.v:127$81_EN[38:0]$248
+    29/31: $1$memwr$\cache$tlb.v:127$81_DATA[38:0]$247
+    30/31: $1$memwr$\cache$tlb.v:127$81_ADDR[2:0]$246
+    31/31: $0\eviction_tgt[2:0]
+
+2.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\tlb.$memwr$\cache$tlb.v:21$1_EN' from process `\tlb.$proc$tlb.v:19$503'.
+No latch inferred for signal `\tlb.$memwr$\cache$tlb.v:22$2_EN' from process `\tlb.$proc$tlb.v:19$503'.
+No latch inferred for signal `\tlb.$memwr$\cache$tlb.v:23$3_EN' from process `\tlb.$proc$tlb.v:19$503'.
+No latch inferred for signal `\tlb.$memwr$\cache$tlb.v:24$4_EN' from process `\tlb.$proc$tlb.v:19$503'.
+No latch inferred for signal `\tlb.$memwr$\cache$tlb.v:25$5_EN' from process `\tlb.$proc$tlb.v:19$503'.
+No latch inferred for signal `\tlb.$memwr$\cache$tlb.v:26$6_EN' from process `\tlb.$proc$tlb.v:19$503'.
+No latch inferred for signal `\tlb.$memwr$\cache$tlb.v:27$7_EN' from process `\tlb.$proc$tlb.v:19$503'.
+No latch inferred for signal `\tlb.$memwr$\cache$tlb.v:28$8_EN' from process `\tlb.$proc$tlb.v:19$503'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:121$80' from process `\tlb.$proc$tlb.v:121$500'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:120$79' from process `\tlb.$proc$tlb.v:120$497'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:119$78' from process `\tlb.$proc$tlb.v:119$494'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:118$77' from process `\tlb.$proc$tlb.v:118$491'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:117$76' from process `\tlb.$proc$tlb.v:117$488'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:116$75' from process `\tlb.$proc$tlb.v:116$485'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:115$74' from process `\tlb.$proc$tlb.v:115$482'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:114$73' from process `\tlb.$proc$tlb.v:114$479'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:110$72' from process `\tlb.$proc$tlb.v:110$476'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:110$71' from process `\tlb.$proc$tlb.v:110$473'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:109$70' from process `\tlb.$proc$tlb.v:109$470'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:109$69' from process `\tlb.$proc$tlb.v:109$467'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:108$68' from process `\tlb.$proc$tlb.v:108$464'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:108$67' from process `\tlb.$proc$tlb.v:108$461'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:107$66' from process `\tlb.$proc$tlb.v:107$458'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:107$65' from process `\tlb.$proc$tlb.v:107$455'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:106$64' from process `\tlb.$proc$tlb.v:106$452'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:106$63' from process `\tlb.$proc$tlb.v:106$449'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:105$62' from process `\tlb.$proc$tlb.v:105$446'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:105$61' from process `\tlb.$proc$tlb.v:105$443'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:104$60' from process `\tlb.$proc$tlb.v:104$440'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:104$59' from process `\tlb.$proc$tlb.v:104$437'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:103$58' from process `\tlb.$proc$tlb.v:103$434'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:103$57' from process `\tlb.$proc$tlb.v:103$431'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:99$56' from process `\tlb.$proc$tlb.v:99$428'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:98$55' from process `\tlb.$proc$tlb.v:98$425'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:97$54' from process `\tlb.$proc$tlb.v:97$422'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:96$53' from process `\tlb.$proc$tlb.v:96$419'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:95$52' from process `\tlb.$proc$tlb.v:95$416'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:94$51' from process `\tlb.$proc$tlb.v:94$413'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:93$50' from process `\tlb.$proc$tlb.v:93$410'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:92$49' from process `\tlb.$proc$tlb.v:92$407'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:86$48' from process `\tlb.$proc$tlb.v:86$404'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:86$47' from process `\tlb.$proc$tlb.v:86$401'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:85$46' from process `\tlb.$proc$tlb.v:85$398'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:85$45' from process `\tlb.$proc$tlb.v:85$395'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:84$44' from process `\tlb.$proc$tlb.v:84$392'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:84$43' from process `\tlb.$proc$tlb.v:84$389'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:83$42' from process `\tlb.$proc$tlb.v:83$386'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:83$41' from process `\tlb.$proc$tlb.v:83$383'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:82$40' from process `\tlb.$proc$tlb.v:82$380'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:82$39' from process `\tlb.$proc$tlb.v:82$377'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:81$38' from process `\tlb.$proc$tlb.v:81$374'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:81$37' from process `\tlb.$proc$tlb.v:81$371'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:80$36' from process `\tlb.$proc$tlb.v:80$368'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:80$35' from process `\tlb.$proc$tlb.v:80$365'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:79$34' from process `\tlb.$proc$tlb.v:79$362'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:79$33' from process `\tlb.$proc$tlb.v:79$359'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:75$32' from process `\tlb.$proc$tlb.v:75$356'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:74$31' from process `\tlb.$proc$tlb.v:74$353'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:73$30' from process `\tlb.$proc$tlb.v:73$350'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:72$29' from process `\tlb.$proc$tlb.v:72$347'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:71$28' from process `\tlb.$proc$tlb.v:71$344'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:70$27' from process `\tlb.$proc$tlb.v:70$341'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:69$26' from process `\tlb.$proc$tlb.v:69$338'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:68$25' from process `\tlb.$proc$tlb.v:68$335'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:64$24' from process `\tlb.$proc$tlb.v:64$332'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:64$23' from process `\tlb.$proc$tlb.v:64$329'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:63$22' from process `\tlb.$proc$tlb.v:63$326'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:63$21' from process `\tlb.$proc$tlb.v:63$323'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:62$20' from process `\tlb.$proc$tlb.v:62$320'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:62$19' from process `\tlb.$proc$tlb.v:62$317'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:61$18' from process `\tlb.$proc$tlb.v:61$314'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:61$17' from process `\tlb.$proc$tlb.v:61$311'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:60$16' from process `\tlb.$proc$tlb.v:60$308'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:60$15' from process `\tlb.$proc$tlb.v:60$305'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:59$14' from process `\tlb.$proc$tlb.v:59$302'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:59$13' from process `\tlb.$proc$tlb.v:59$299'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:58$12' from process `\tlb.$proc$tlb.v:58$296'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:58$11' from process `\tlb.$proc$tlb.v:58$293'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:57$10' from process `\tlb.$proc$tlb.v:57$290'.
+No latch inferred for signal `\tlb.$mem2bits$\cache$tlb.v:57$9' from process `\tlb.$proc$tlb.v:57$287'.
+
+2.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\tlb.\eviction_tgt' using process `\tlb.$proc$tlb.v:124$234'.
+  created $dff cell `$procdff$690' with positive edge clock.
+Creating register for signal `\tlb.$memwr$\cache$tlb.v:127$81_ADDR' using process `\tlb.$proc$tlb.v:124$234'.
+  created $dff cell `$procdff$691' with positive edge clock.
+Creating register for signal `\tlb.$memwr$\cache$tlb.v:127$81_DATA' using process `\tlb.$proc$tlb.v:124$234'.
+  created $dff cell `$procdff$692' with positive edge clock.
+Creating register for signal `\tlb.$memwr$\cache$tlb.v:127$81_EN' using process `\tlb.$proc$tlb.v:124$234'.
+  created $dff cell `$procdff$693' with positive edge clock.
+Creating register for signal `\tlb.$memwr$\cache$tlb.v:130$82_EN' using process `\tlb.$proc$tlb.v:124$234'.
+  created $dff cell `$procdff$694' with positive edge clock.
+Creating register for signal `\tlb.$memwr$\cache$tlb.v:131$83_EN' using process `\tlb.$proc$tlb.v:124$234'.
+  created $dff cell `$procdff$695' with positive edge clock.
+Creating register for signal `\tlb.$memwr$\cache$tlb.v:132$84_EN' using process `\tlb.$proc$tlb.v:124$234'.
+  created $dff cell `$procdff$696' with positive edge clock.
+Creating register for signal `\tlb.$memwr$\cache$tlb.v:133$85_EN' using process `\tlb.$proc$tlb.v:124$234'.
+  created $dff cell `$procdff$697' with positive edge clock.
+Creating register for signal `\tlb.$memwr$\cache$tlb.v:134$86_EN' using process `\tlb.$proc$tlb.v:124$234'.
+  created $dff cell `$procdff$698' with positive edge clock.
+Creating register for signal `\tlb.$memwr$\cache$tlb.v:135$87_EN' using process `\tlb.$proc$tlb.v:124$234'.
+  created $dff cell `$procdff$699' with positive edge clock.
+Creating register for signal `\tlb.$memwr$\cache$tlb.v:136$88_EN' using process `\tlb.$proc$tlb.v:124$234'.
+  created $dff cell `$procdff$700' with positive edge clock.
+Creating register for signal `\tlb.$memwr$\cache$tlb.v:137$89_EN' using process `\tlb.$proc$tlb.v:124$234'.
+  created $dff cell `$procdff$701' with positive edge clock.
+
+2.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `tlb.$proc$tlb.v:32$512'.
+Removing empty process `tlb.$proc$tlb.v:19$503'.
+Removing empty process `tlb.$proc$tlb.v:121$500'.
+Removing empty process `tlb.$proc$tlb.v:120$497'.
+Removing empty process `tlb.$proc$tlb.v:119$494'.
+Removing empty process `tlb.$proc$tlb.v:118$491'.
+Removing empty process `tlb.$proc$tlb.v:117$488'.
+Removing empty process `tlb.$proc$tlb.v:116$485'.
+Removing empty process `tlb.$proc$tlb.v:115$482'.
+Removing empty process `tlb.$proc$tlb.v:114$479'.
+Removing empty process `tlb.$proc$tlb.v:110$476'.
+Removing empty process `tlb.$proc$tlb.v:110$473'.
+Removing empty process `tlb.$proc$tlb.v:109$470'.
+Removing empty process `tlb.$proc$tlb.v:109$467'.
+Removing empty process `tlb.$proc$tlb.v:108$464'.
+Removing empty process `tlb.$proc$tlb.v:108$461'.
+Removing empty process `tlb.$proc$tlb.v:107$458'.
+Removing empty process `tlb.$proc$tlb.v:107$455'.
+Removing empty process `tlb.$proc$tlb.v:106$452'.
+Removing empty process `tlb.$proc$tlb.v:106$449'.
+Removing empty process `tlb.$proc$tlb.v:105$446'.
+Removing empty process `tlb.$proc$tlb.v:105$443'.
+Removing empty process `tlb.$proc$tlb.v:104$440'.
+Removing empty process `tlb.$proc$tlb.v:104$437'.
+Removing empty process `tlb.$proc$tlb.v:103$434'.
+Removing empty process `tlb.$proc$tlb.v:103$431'.
+Removing empty process `tlb.$proc$tlb.v:99$428'.
+Removing empty process `tlb.$proc$tlb.v:98$425'.
+Removing empty process `tlb.$proc$tlb.v:97$422'.
+Removing empty process `tlb.$proc$tlb.v:96$419'.
+Removing empty process `tlb.$proc$tlb.v:95$416'.
+Removing empty process `tlb.$proc$tlb.v:94$413'.
+Removing empty process `tlb.$proc$tlb.v:93$410'.
+Removing empty process `tlb.$proc$tlb.v:92$407'.
+Removing empty process `tlb.$proc$tlb.v:86$404'.
+Removing empty process `tlb.$proc$tlb.v:86$401'.
+Removing empty process `tlb.$proc$tlb.v:85$398'.
+Removing empty process `tlb.$proc$tlb.v:85$395'.
+Removing empty process `tlb.$proc$tlb.v:84$392'.
+Removing empty process `tlb.$proc$tlb.v:84$389'.
+Removing empty process `tlb.$proc$tlb.v:83$386'.
+Removing empty process `tlb.$proc$tlb.v:83$383'.
+Removing empty process `tlb.$proc$tlb.v:82$380'.
+Removing empty process `tlb.$proc$tlb.v:82$377'.
+Removing empty process `tlb.$proc$tlb.v:81$374'.
+Removing empty process `tlb.$proc$tlb.v:81$371'.
+Removing empty process `tlb.$proc$tlb.v:80$368'.
+Removing empty process `tlb.$proc$tlb.v:80$365'.
+Removing empty process `tlb.$proc$tlb.v:79$362'.
+Removing empty process `tlb.$proc$tlb.v:79$359'.
+Removing empty process `tlb.$proc$tlb.v:75$356'.
+Removing empty process `tlb.$proc$tlb.v:74$353'.
+Removing empty process `tlb.$proc$tlb.v:73$350'.
+Removing empty process `tlb.$proc$tlb.v:72$347'.
+Removing empty process `tlb.$proc$tlb.v:71$344'.
+Removing empty process `tlb.$proc$tlb.v:70$341'.
+Removing empty process `tlb.$proc$tlb.v:69$338'.
+Removing empty process `tlb.$proc$tlb.v:68$335'.
+Removing empty process `tlb.$proc$tlb.v:64$332'.
+Removing empty process `tlb.$proc$tlb.v:64$329'.
+Removing empty process `tlb.$proc$tlb.v:63$326'.
+Removing empty process `tlb.$proc$tlb.v:63$323'.
+Removing empty process `tlb.$proc$tlb.v:62$320'.
+Removing empty process `tlb.$proc$tlb.v:62$317'.
+Removing empty process `tlb.$proc$tlb.v:61$314'.
+Removing empty process `tlb.$proc$tlb.v:61$311'.
+Removing empty process `tlb.$proc$tlb.v:60$308'.
+Removing empty process `tlb.$proc$tlb.v:60$305'.
+Removing empty process `tlb.$proc$tlb.v:59$302'.
+Removing empty process `tlb.$proc$tlb.v:59$299'.
+Removing empty process `tlb.$proc$tlb.v:58$296'.
+Removing empty process `tlb.$proc$tlb.v:58$293'.
+Removing empty process `tlb.$proc$tlb.v:57$290'.
+Removing empty process `tlb.$proc$tlb.v:57$287'.
+Found and cleaned up 3 empty switches in `\tlb.$proc$tlb.v:124$234'.
+Removing empty process `tlb.$proc$tlb.v:124$234'.
+Cleaned up 3 empty switches.
+
+2.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tlb.
+<suppressed ~5 debug messages>
+
+2.4. Executing FUTURE pass.
+
+2.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tlb.
+
+2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tlb..
+Removed 11 unused cells and 284 unused wires.
+<suppressed ~12 debug messages>
+
+2.7. Executing CHECK pass (checking for obvious problems).
+Checking module tlb...
+Found and reported 0 problems.
+
+2.8. Executing OPT pass (performing simple optimizations).
+
+2.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tlb.
+
+2.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tlb'.
+<suppressed ~198 debug messages>
+Removed a total of 66 cells.
+
+2.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tlb..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$518.
+    dead port 2/2 on $mux $procmux$520.
+    dead port 1/2 on $mux $procmux$527.
+    dead port 2/2 on $mux $procmux$529.
+    dead port 1/2 on $mux $procmux$536.
+    dead port 2/2 on $mux $procmux$538.
+    dead port 1/2 on $mux $procmux$545.
+    dead port 2/2 on $mux $procmux$547.
+    dead port 1/2 on $mux $procmux$554.
+    dead port 2/2 on $mux $procmux$556.
+    dead port 1/2 on $mux $procmux$563.
+    dead port 2/2 on $mux $procmux$565.
+    dead port 1/2 on $mux $procmux$572.
+    dead port 2/2 on $mux $procmux$574.
+    dead port 1/2 on $mux $procmux$581.
+    dead port 2/2 on $mux $procmux$583.
+    dead port 2/2 on $mux $procmux$589.
+    dead port 2/2 on $mux $procmux$595.
+    dead port 2/2 on $mux $procmux$601.
+    dead port 2/2 on $mux $procmux$607.
+    dead port 2/2 on $mux $procmux$613.
+    dead port 2/2 on $mux $procmux$619.
+    dead port 2/2 on $mux $procmux$625.
+    dead port 2/2 on $mux $procmux$631.
+    dead port 2/2 on $mux $procmux$637.
+    dead port 2/2 on $mux $procmux$643.
+    dead port 2/2 on $mux $procmux$649.
+Removed 27 multiplexer ports.
+<suppressed ~135 debug messages>
+
+2.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tlb.
+    Consolidated identical input bits for $mux cell $procmux$515:
+      Old ports: A=39'000000000000000000000000000000000000000, B=39'111111111111111111111111111111111111111, Y=$procmux$515_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$515_Y [0]
+      New connections: $procmux$515_Y [38:1] = { $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] $procmux$515_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$524:
+      Old ports: A=39'000000000000000000000000000000000000000, B=39'111111111111111111111111111111111111111, Y=$procmux$524_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$524_Y [0]
+      New connections: $procmux$524_Y [38:1] = { $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] $procmux$524_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$533:
+      Old ports: A=39'000000000000000000000000000000000000000, B=39'111111111111111111111111111111111111111, Y=$procmux$533_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$533_Y [0]
+      New connections: $procmux$533_Y [38:1] = { $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] $procmux$533_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$542:
+      Old ports: A=39'000000000000000000000000000000000000000, B=39'111111111111111111111111111111111111111, Y=$procmux$542_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$542_Y [0]
+      New connections: $procmux$542_Y [38:1] = { $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] $procmux$542_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$551:
+      Old ports: A=39'000000000000000000000000000000000000000, B=39'111111111111111111111111111111111111111, Y=$procmux$551_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$551_Y [0]
+      New connections: $procmux$551_Y [38:1] = { $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] $procmux$551_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$560:
+      Old ports: A=39'000000000000000000000000000000000000000, B=39'111111111111111111111111111111111111111, Y=$procmux$560_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$560_Y [0]
+      New connections: $procmux$560_Y [38:1] = { $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] $procmux$560_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$569:
+      Old ports: A=39'000000000000000000000000000000000000000, B=39'111111111111111111111111111111111111111, Y=$procmux$569_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$569_Y [0]
+      New connections: $procmux$569_Y [38:1] = { $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] $procmux$569_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$578:
+      Old ports: A=39'000000000000000000000000000000000000000, B=39'111111111111111111111111111111111111111, Y=$procmux$578_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$578_Y [0]
+      New connections: $procmux$578_Y [38:1] = { $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] $procmux$578_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$587:
+      Old ports: A=39'000000000000000000000000000000000000000, B=39'111111111111111111111111111111111111111, Y=$procmux$587_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$587_Y [0]
+      New connections: $procmux$587_Y [38:1] = { $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] $procmux$587_Y [0] }
+  Optimizing cells in module \tlb.
+    Consolidated identical input bits for $mux cell $procmux$605:
+      Old ports: A=$3$memwr$\cache$tlb.v:137$89_EN[38:0]$278, B=39'000000000000000000000000000000000000000, Y=$procmux$605_Y
+      New ports: A=$procmux$515_Y [0], B=1'0, Y=$procmux$605_Y [0]
+      New connections: $procmux$605_Y [38:1] = { $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] $procmux$605_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$611:
+      Old ports: A=$3$memwr$\cache$tlb.v:136$88_EN[38:0]$277, B=39'000000000000000000000000000000000000000, Y=$procmux$611_Y
+      New ports: A=$procmux$524_Y [0], B=1'0, Y=$procmux$611_Y [0]
+      New connections: $procmux$611_Y [38:1] = { $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] $procmux$611_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$617:
+      Old ports: A=$3$memwr$\cache$tlb.v:135$87_EN[38:0]$276, B=39'000000000000000000000000000000000000000, Y=$procmux$617_Y
+      New ports: A=$procmux$533_Y [0], B=1'0, Y=$procmux$617_Y [0]
+      New connections: $procmux$617_Y [38:1] = { $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] $procmux$617_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$623:
+      Old ports: A=$3$memwr$\cache$tlb.v:134$86_EN[38:0]$275, B=39'000000000000000000000000000000000000000, Y=$procmux$623_Y
+      New ports: A=$procmux$542_Y [0], B=1'0, Y=$procmux$623_Y [0]
+      New connections: $procmux$623_Y [38:1] = { $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] $procmux$623_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$629:
+      Old ports: A=$3$memwr$\cache$tlb.v:133$85_EN[38:0]$274, B=39'000000000000000000000000000000000000000, Y=$procmux$629_Y
+      New ports: A=$procmux$551_Y [0], B=1'0, Y=$procmux$629_Y [0]
+      New connections: $procmux$629_Y [38:1] = { $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] $procmux$629_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$635:
+      Old ports: A=$3$memwr$\cache$tlb.v:132$84_EN[38:0]$273, B=39'000000000000000000000000000000000000000, Y=$procmux$635_Y
+      New ports: A=$procmux$560_Y [0], B=1'0, Y=$procmux$635_Y [0]
+      New connections: $procmux$635_Y [38:1] = { $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] $procmux$635_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$641:
+      Old ports: A=$3$memwr$\cache$tlb.v:131$83_EN[38:0]$272, B=39'000000000000000000000000000000000000000, Y=$procmux$641_Y
+      New ports: A=$procmux$569_Y [0], B=1'0, Y=$procmux$641_Y [0]
+      New connections: $procmux$641_Y [38:1] = { $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] $procmux$641_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$647:
+      Old ports: A=$3$memwr$\cache$tlb.v:130$82_EN[38:0]$271, B=39'000000000000000000000000000000000000000, Y=$procmux$647_Y
+      New ports: A=$procmux$578_Y [0], B=1'0, Y=$procmux$647_Y [0]
+      New connections: $procmux$647_Y [38:1] = { $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] $procmux$647_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$676:
+      Old ports: A=39'000000000000000000000000000000000000000, B=$2$memwr$\cache$tlb.v:127$81_EN[38:0]$261, Y=$0$memwr$\cache$tlb.v:127$81_EN[38:0]$237
+      New ports: A=1'0, B=$procmux$587_Y [0], Y=$0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0]
+      New connections: $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [38:1] = { $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] $0$memwr$\cache$tlb.v:127$81_EN[38:0]$237 [0] }
+  Optimizing cells in module \tlb.
+    Consolidated identical input bits for $mux cell $procmux$652:
+      Old ports: A=39'000000000000000000000000000000000000000, B=$2$memwr$\cache$tlb.v:137$89_EN[38:0]$269, Y=$0$memwr$\cache$tlb.v:137$89_EN[38:0]$245
+      New ports: A=1'0, B=$procmux$605_Y [0], Y=$0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0]
+      New connections: $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [38:1] = { $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] $0$memwr$\cache$tlb.v:137$89_EN[38:0]$245 [0] }
+    Consolidated identical input bits for $mux cell $procmux$655:
+      Old ports: A=39'000000000000000000000000000000000000000, B=$2$memwr$\cache$tlb.v:136$88_EN[38:0]$268, Y=$0$memwr$\cache$tlb.v:136$88_EN[38:0]$244
+      New ports: A=1'0, B=$procmux$611_Y [0], Y=$0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0]
+      New connections: $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [38:1] = { $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] $0$memwr$\cache$tlb.v:136$88_EN[38:0]$244 [0] }
+    Consolidated identical input bits for $mux cell $procmux$658:
+      Old ports: A=39'000000000000000000000000000000000000000, B=$2$memwr$\cache$tlb.v:135$87_EN[38:0]$267, Y=$0$memwr$\cache$tlb.v:135$87_EN[38:0]$243
+      New ports: A=1'0, B=$procmux$617_Y [0], Y=$0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0]
+      New connections: $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [38:1] = { $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] $0$memwr$\cache$tlb.v:135$87_EN[38:0]$243 [0] }
+    Consolidated identical input bits for $mux cell $procmux$661:
+      Old ports: A=39'000000000000000000000000000000000000000, B=$2$memwr$\cache$tlb.v:134$86_EN[38:0]$266, Y=$0$memwr$\cache$tlb.v:134$86_EN[38:0]$242
+      New ports: A=1'0, B=$procmux$623_Y [0], Y=$0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0]
+      New connections: $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [38:1] = { $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] $0$memwr$\cache$tlb.v:134$86_EN[38:0]$242 [0] }
+    Consolidated identical input bits for $mux cell $procmux$664:
+      Old ports: A=39'000000000000000000000000000000000000000, B=$2$memwr$\cache$tlb.v:133$85_EN[38:0]$265, Y=$0$memwr$\cache$tlb.v:133$85_EN[38:0]$241
+      New ports: A=1'0, B=$procmux$629_Y [0], Y=$0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0]
+      New connections: $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [38:1] = { $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] $0$memwr$\cache$tlb.v:133$85_EN[38:0]$241 [0] }
+    Consolidated identical input bits for $mux cell $procmux$667:
+      Old ports: A=39'000000000000000000000000000000000000000, B=$2$memwr$\cache$tlb.v:132$84_EN[38:0]$264, Y=$0$memwr$\cache$tlb.v:132$84_EN[38:0]$240
+      New ports: A=1'0, B=$procmux$635_Y [0], Y=$0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0]
+      New connections: $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [38:1] = { $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] $0$memwr$\cache$tlb.v:132$84_EN[38:0]$240 [0] }
+    Consolidated identical input bits for $mux cell $procmux$670:
+      Old ports: A=39'000000000000000000000000000000000000000, B=$2$memwr$\cache$tlb.v:131$83_EN[38:0]$263, Y=$0$memwr$\cache$tlb.v:131$83_EN[38:0]$239
+      New ports: A=1'0, B=$procmux$641_Y [0], Y=$0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0]
+      New connections: $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [38:1] = { $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] $0$memwr$\cache$tlb.v:131$83_EN[38:0]$239 [0] }
+    Consolidated identical input bits for $mux cell $procmux$673:
+      Old ports: A=39'000000000000000000000000000000000000000, B=$2$memwr$\cache$tlb.v:130$82_EN[38:0]$262, Y=$0$memwr$\cache$tlb.v:130$82_EN[38:0]$238
+      New ports: A=1'0, B=$procmux$647_Y [0], Y=$0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0]
+      New connections: $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [38:1] = { $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] $0$memwr$\cache$tlb.v:130$82_EN[38:0]$238 [0] }
+  Optimizing cells in module \tlb.
+Performed a total of 26 changes.
+
+2.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tlb'.
+<suppressed ~66 debug messages>
+Removed a total of 22 cells.
+
+2.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tlb..
+Removed 0 unused cells and 115 unused wires.
+<suppressed ~1 debug messages>
+
+2.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tlb.
+
+2.8.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.8.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tlb..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~82 debug messages>
+
+2.8.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tlb.
+Performed a total of 0 changes.
+
+2.8.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tlb'.
+Removed a total of 0 cells.
+
+2.8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tlb..
+
+2.8.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tlb.
+
+2.8.14. Finished fast OPT passes. (There is nothing left to do.)
+
+2.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 29 address bits (of 32) from memory init port tlb.$auto$proc_memwr.cc:45:proc_memwr$703 (cache).
+Removed top 29 address bits (of 32) from memory init port tlb.$auto$proc_memwr.cc:45:proc_memwr$704 (cache).
+Removed top 29 address bits (of 32) from memory init port tlb.$auto$proc_memwr.cc:45:proc_memwr$705 (cache).
+Removed top 29 address bits (of 32) from memory init port tlb.$auto$proc_memwr.cc:45:proc_memwr$706 (cache).
+Removed top 29 address bits (of 32) from memory init port tlb.$auto$proc_memwr.cc:45:proc_memwr$707 (cache).
+Removed top 29 address bits (of 32) from memory init port tlb.$auto$proc_memwr.cc:45:proc_memwr$708 (cache).
+Removed top 29 address bits (of 32) from memory init port tlb.$auto$proc_memwr.cc:45:proc_memwr$709 (cache).
+Removed top 29 address bits (of 32) from memory init port tlb.$auto$proc_memwr.cc:45:proc_memwr$710 (cache).
+Removed top 29 address bits (of 32) from memory init port tlb.$meminit$\cache$tlb.v:21$279 (cache).
+Removed top 29 address bits (of 32) from memory init port tlb.$meminit$\cache$tlb.v:22$280 (cache).
+Removed top 29 address bits (of 32) from memory init port tlb.$meminit$\cache$tlb.v:23$281 (cache).
+Removed top 29 address bits (of 32) from memory init port tlb.$meminit$\cache$tlb.v:24$282 (cache).
+Removed top 29 address bits (of 32) from memory init port tlb.$meminit$\cache$tlb.v:25$283 (cache).
+Removed top 29 address bits (of 32) from memory init port tlb.$meminit$\cache$tlb.v:26$284 (cache).
+Removed top 29 address bits (of 32) from memory init port tlb.$meminit$\cache$tlb.v:27$285 (cache).
+Removed top 29 address bits (of 32) from memory init port tlb.$meminit$\cache$tlb.v:28$286 (cache).
+Removed top 29 address bits (of 32) from memory read port tlb.$memrd$\cache$tlb.v:103$433 (cache).
+Removed top 29 address bits (of 32) from memory read port tlb.$memrd$\cache$tlb.v:104$439 (cache).
+Removed top 29 address bits (of 32) from memory read port tlb.$memrd$\cache$tlb.v:105$445 (cache).
+Removed top 29 address bits (of 32) from memory read port tlb.$memrd$\cache$tlb.v:106$451 (cache).
+Removed top 29 address bits (of 32) from memory read port tlb.$memrd$\cache$tlb.v:107$457 (cache).
+Removed top 29 address bits (of 32) from memory read port tlb.$memrd$\cache$tlb.v:108$463 (cache).
+Removed top 29 address bits (of 32) from memory read port tlb.$memrd$\cache$tlb.v:109$469 (cache).
+Removed top 29 address bits (of 32) from memory read port tlb.$memrd$\cache$tlb.v:110$475 (cache).
+Removed top 7 bits (of 8) from mux cell tlb.$ternary$tlb.v:42$96 ($mux).
+Removed top 3 bits (of 4) from port B of cell tlb.$eq$tlb.v:69$135 ($eq).
+Removed top 2 bits (of 4) from port B of cell tlb.$eq$tlb.v:70$136 ($eq).
+Removed top 2 bits (of 4) from port B of cell tlb.$eq$tlb.v:71$137 ($eq).
+Removed top 1 bits (of 4) from port B of cell tlb.$eq$tlb.v:72$138 ($eq).
+Removed top 1 bits (of 4) from port B of cell tlb.$eq$tlb.v:73$139 ($eq).
+Removed top 1 bits (of 4) from port B of cell tlb.$eq$tlb.v:74$140 ($eq).
+Removed top 1 bits (of 4) from port B of cell tlb.$eq$tlb.v:75$141 ($eq).
+Removed top 3 bits (of 4) from port B of cell tlb.$eq$tlb.v:93$177 ($eq).
+Removed top 2 bits (of 4) from port B of cell tlb.$eq$tlb.v:94$178 ($eq).
+Removed top 2 bits (of 4) from port B of cell tlb.$eq$tlb.v:95$179 ($eq).
+Removed top 1 bits (of 4) from port B of cell tlb.$eq$tlb.v:96$180 ($eq).
+Removed top 1 bits (of 4) from port B of cell tlb.$eq$tlb.v:97$181 ($eq).
+Removed top 1 bits (of 4) from port B of cell tlb.$eq$tlb.v:98$182 ($eq).
+Removed top 1 bits (of 4) from port B of cell tlb.$eq$tlb.v:99$183 ($eq).
+Removed top 3 bits (of 4) from port B of cell tlb.$eq$tlb.v:115$219 ($eq).
+Removed top 2 bits (of 4) from port B of cell tlb.$eq$tlb.v:116$220 ($eq).
+Removed top 2 bits (of 4) from port B of cell tlb.$eq$tlb.v:117$221 ($eq).
+Removed top 1 bits (of 4) from port B of cell tlb.$eq$tlb.v:118$222 ($eq).
+Removed top 1 bits (of 4) from port B of cell tlb.$eq$tlb.v:119$223 ($eq).
+Removed top 1 bits (of 4) from port B of cell tlb.$eq$tlb.v:120$224 ($eq).
+Removed top 1 bits (of 4) from port B of cell tlb.$eq$tlb.v:121$225 ($eq).
+Removed top 2 bits (of 3) from port B of cell tlb.$add$tlb.v:128$270 ($add).
+Removed top 7 bits (of 8) from wire tlb.$ternary$tlb.v:42$96_Y.
+
+2.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tlb..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+2.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.12. Executing OPT pass (performing simple optimizations).
+
+2.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tlb.
+
+2.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tlb'.
+Removed a total of 0 cells.
+
+2.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tlb..
+
+2.12.4. Finished fast OPT passes.
+
+2.13. Printing statistics.
+
+=== tlb ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      179 wires
+     1236 wire bits
+       27 public wires
+      295 public wire bits
+       18 ports
+      213 port bits
+      157 cells
+        1   $add
+        1   $dff
+       47   $eq
+       30   $logic_and
+        7   $logic_not
+        2   $lt
+        1   $mem_v2
+       66   $mux
+        2   $reduce_bool
+
+2.14. Executing CHECK pass (checking for obvious problems).
+Checking module tlb...
+Found and reported 0 problems.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `tlb'. Setting top module to tlb.
+
+3.1. Analyzing design hierarchy..
+Top module:  \tlb
+
+3.2. Analyzing design hierarchy..
+Top module:  \tlb
+Removed 0 unused modules.
+
+4. Executing jny backend.
+
+5. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 7e5aebec94, CPU: user 0.10s system 0.02s, MEM: 18.72 MB peak
+Yosys 0.60+70 (git sha1 8101c87fa, clang++ 18.1.8 -fPIC -O3)
+Time spent: 21% 5x opt_clean (0 sec), 17% 2x check (0 sec), ...
